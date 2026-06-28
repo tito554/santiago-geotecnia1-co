@@ -1,0 +1,45 @@
+# Geotecnia1 — Santiago
+
+> Geotechnical engineering services in Santiago, Chile.
+
+## Services
+- [Aislacion Sismica](https://santiago.geotecnia1.co/aislacion-sismica/)
+- [Anclajes](https://santiago.geotecnia1.co/anclajes/)
+- [Calicatas Exploratorias](https://santiago.geotecnia1.co/calicatas-exploratorias/)
+- [Cbr Vial](https://santiago.geotecnia1.co/cbr-vial/)
+- [Cimentaciones](https://santiago.geotecnia1.co/cimentaciones/)
+- [Cimentaciones Superficiales](https://santiago.geotecnia1.co/cimentaciones-superficiales/)
+- [Columnas Grava](https://santiago.geotecnia1.co/columnas-grava/)
+- [Ensayo Cpt](https://santiago.geotecnia1.co/ensayo-cpt/)
+- [Excavaciones Profundas](https://santiago.geotecnia1.co/excavaciones-profundas/)
+- [Excavaciones Subterraneo](https://santiago.geotecnia1.co/excavaciones-subterraneo/)
+- [Exploracion](https://santiago.geotecnia1.co/exploracion/)
+- [Geofisica](https://santiago.geotecnia1.co/geofisica/)
+- [Geotecnia Vial](https://santiago.geotecnia1.co/geotecnia-vial/)
+- [Granulometria](https://santiago.geotecnia1.co/granulometria/)
+- [Grouting](https://santiago.geotecnia1.co/grouting/)
+- [Laboratorio In Situ](https://santiago.geotecnia1.co/laboratorio-in-situ/)
+- [Laboratorio Lab](https://santiago.geotecnia1.co/laboratorio-lab/)
+- [Limites Atterberg](https://santiago.geotecnia1.co/limites-atterberg/)
+- [Masw Vs30](https://santiago.geotecnia1.co/masw-vs30/)
+- [Mejoramiento](https://santiago.geotecnia1.co/mejoramiento/)
+- [Microzonificacion Sismica](https://santiago.geotecnia1.co/microzonificacion-sismica/)
+- [Muros Contencion](https://santiago.geotecnia1.co/muros-contencion/)
+- [Pavimento Flexible](https://santiago.geotecnia1.co/pavimento-flexible/)
+- [Pavimento Rigido](https://santiago.geotecnia1.co/pavimento-rigido/)
+- [Permeabilidad Campo](https://santiago.geotecnia1.co/permeabilidad-campo/)
+- [Pilotes](https://santiago.geotecnia1.co/pilotes/)
+- [Placa De Carga](https://santiago.geotecnia1.co/placa-de-carga/)
+- [Resistividad Electrica Sev](https://santiago.geotecnia1.co/resistividad-electrica-sev/)
+- [Sismica](https://santiago.geotecnia1.co/sismica/)
+- [Taludes](https://santiago.geotecnia1.co/taludes/)
+- [Tomografia Sismica](https://santiago.geotecnia1.co/tomografia-sismica/)
+- [Tuneles Suelo Blando](https://santiago.geotecnia1.co/tuneles-suelo-blando/)
+- [Vibrocompactacion](https://santiago.geotecnia1.co/vibrocompactacion/)
+
+## Contact
+- Website: https://santiago.geotecnia1.co/
+
+## About
+This site provides geotechnical engineering services in Santiago, Chile.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
